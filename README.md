@@ -117,6 +117,9 @@ print("Maximum Gain =", round(max(GdB), 2), "dB")
 print("ASE Power at maximum gain =", f"{Pase[-1]:.3e}", "W")
 print("Simulation completed.")
 ```
+## Tabulation
+<img width="1600" height="961" alt="image" src="https://github.com/user-attachments/assets/a171a67b-04f8-4240-9081-c34c4cbdd05e" />
+
 ## Output
 <img width="563" height="455" alt="image" src="https://github.com/user-attachments/assets/8c986839-8a9c-430e-9272-dde6bf50cd34" />
 <img width="562" height="455" alt="image" src="https://github.com/user-attachments/assets/45bad641-929f-475b-848f-f362d367cc35" />
